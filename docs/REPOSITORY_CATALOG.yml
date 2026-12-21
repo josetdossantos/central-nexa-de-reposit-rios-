@@ -24,6 +24,7 @@ projects:
     repository_reference: "https://github.com/josetdossantos/nexa-interconect-"
     relation: "associação documental pendente de confirmação"
     status: "não verificado"
+    evidence: "Especificação de identidade e memória conhecida; repositório independente e implementação não confirmados."
   - id: ninja-shobu
     name: "NINJA-SHOBU"
     repository: "https://github.com/josetdossantos/NINJA-SHOBU"
@@ -44,10 +45,9 @@ projects:
   - id: nexa-fi
     name: "NEXA-FI"
     repository: null
-    repository_reference: "https://github.com/josetdossantos/nexa-interconect-"
-    relation: "módulo proposto"
+    relation: "projeto independente integrado ao ecossistema NEXA"
     status: "planejado"
-    evidence: "Conceito documental; não há aplicação independente confirmada."
+    evidence: "Definição original ainda não recuperada; escopo e funcionalidades não devem ser presumidos."
   - id: manga-anime-universe
     name: "Universo de mangá e anime"
     repository: null
