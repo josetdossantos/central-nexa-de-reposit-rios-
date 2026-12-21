@@ -1,55 +1,85 @@
-# Índice e situação dos projetos
+# PROJECT_INDEX — Índice e situação dos projetos
 
-Este documento é um mapa de alto nível. Situações abaixo refletem somente o que foi observado na documentação disponível durante a organização inicial; não substituem inspeção de código, testes recentes ou validação em dispositivo.
-
-## MEF — governança do ecossistema
-- **Papel:** centro de gravidade organizacional, medição da estrutura familiar, supervisão humana, critérios legais, auditoria e priorização.
-- **Estado:** estrutura metodológica definida em conversas; implementação como sistema próprio não verificada nesta central.
-- **Próximo passo:** documentar requisitos, papéis, fluxo de aprovação, matriz de riscos e painel mínimo.
+**Última revisão documental:** 2026-12-20.  
+**Regra:** estado do projeto não é sinônimo de estado do repositório. O índice separa referências observadas, declarações existentes e validação ainda pendente.
 
 ## NEXA INTERCONECT
 - **Repositório:** https://github.com/josetdossantos/nexa-interconect-
-- **Papel:** ecossistema modular para conectar pessoas, aplicações, serviços, dados e agentes por interfaces explícitas e auditáveis.
-- **Evidência documental observada:** README descreve fundação documental, policy engine de referência, nove testes automatizados e CI. Isso não equivale a um produto completo ou serviço de produção.
-- **Próximo passo:** revisar STATUS.md, roadmap, arquitetura, segurança e testes diretamente no repositório.
+- **Referência observada:** README da branch `main`.
+- **Conteúdo declarado pelo repositório:** fundação documental; policy engine de referência em `src/policy-engine.mjs`; nove testes automatizados; workflow de CI.
+- **Estado no índice:** em desenvolvimento (escopo de fundação).
+- **Não afirmar:** serviço de produção, identidade/autorização completa ou ecossistema integrado.
+- **Pendências de auditoria:** conferir commit mais recente, workflows atuais, resultado dos nove testes e inventário completo de módulos.
 
-## NEXA-FI
-- **Repositório de referência:** NEXA INTERCONECT.
-- **Papel proposto:** módulo de conectividade resiliente: descoberta de redes autorizadas, economia de dados, integração de conectividade licenciada e comunicação local/offline quando suportada.
-- **Estado:** conceito e nome de trabalho; não implementado.
-- **Limites:** não promete acesso gratuito a redes privadas, não contorna autenticação de operadoras e depende de hardware, cobertura, contratos e regras aplicáveis.
-- **Próximo passo:** requisitos e estudo de viabilidade Android, começando sem alterações no aparelho.
-
-## NEXORA (repositório historicamente chamado Nextory)
+## NEXORA
 - **Repositório:** https://github.com/josetdossantos/Nextory
-- **Papel:** plataforma de engenharia de software, diagnóstico, testes e recuperação assistida.
-- **Evidência documental observada:** README descreve arquitetura e protótipo Android Kotlin/WebView, núcleo de permissões e auditoria, e testes. Não é produto final.
-- **Próximo passo:** conferir nome canônico, escopo, estado da implementação e roadmap.
+- **Nome histórico:** Nextory; README atual identifica o projeto como NEXORA.
+- **Conteúdo declarado pelo repositório:** arquitetura, núcleo executável de permissões, gateway, auditoria, testes e protótipo Android Kotlin/WebView.
+- **Estado no índice:** em desenvolvimento (protótipo).
+- **Limitações declaradas:** sem identidade de produção, consentimento autenticado, persistência de permissões ou execução isolada de produção; aplicativo Android requer verificação de CI e dispositivo.
+- **Pendências de auditoria:** verificar branch canônica, commit, testes, workflows e situação de PRs. Não renomear repositório sem decisão explícita.
 
-## Ninja Shobu
-- **Repositório:** https://github.com/josetdossantos/NINJA-SHOBU
-- **Papel:** RPG de ação 3D independente.
-- **Evidência documental observada:** README descreve projeto Godot 4.5.1, sistemas de combate/RPG e cinco testes automatizados aprovados no estado documentado. O personagem visual é provisório; APK requer validação em aparelho real.
-- **Próximo passo:** revisar workflow/commit atual, arte, integração de mundo e teste real no Android sem substituir builds estáveis.
+## NEXIRA
+- **Referência de associação:** NEXA INTERCONECT; repositório independente não confirmado.
+- **Contexto documental:** iniciativa de memória/continuidade com proveniência e separação entre fatos, inferências e opiniões.
+- **Estado no índice:** não verificado quanto a repositório e implementação.
+- **Pendência:** identificar a especificação canônica e decidir formalmente se é módulo, serviço ou projeto independente.
+
+## NINJA-SHOBU
+- **Repositório:** https://github.com/josetdossantos/NINJA-SHOBU (privado; acesso restrito).
+- **Conteúdo declarado no README da branch `main`:** projeto Godot 4.5.1, cena 3D, ciclo de combate, sistemas de RPG, salvamento JSON e cinco testes headless. O README registra que os cinco testes passaram no estado nele documentado.
+- **Estado no índice:** em desenvolvimento.
+- **Limitações declaradas:** personagem visual provisório; APK de depuração não é release; instalação e execução em aparelho real são necessárias para validação Android.
+- **Pendências de auditoria:** conferir commit e workflow atuais, branch de recuperação ativa, integração do mundo e evidência de execução em dispositivo. Não substituir APK estável por build experimental.
 
 ## PRATIQUE
+- **Repositório/fonte canônica:** não confirmado no inventário acessível nesta revisão.
 - **Papel:** aprendizagem prática e desenvolvimento de competências.
-- **Estado:** projeto conhecido; repositório e estado técnico atual ainda não confirmados nesta central.
-- **Próximo passo:** localizar repositório/fonte canônica e inventariar entregas existentes.
+- **Estado no índice:** não verificado.
+- **Pendência:** identificar fonte canônica e inventariar código, conteúdo, versões e testes existentes.
 
 ## VISORUM
-- **Papel:** projeto de experiência e tecnologia visual.
-- **Estado:** projeto conhecido; repositório e estado técnico atual ainda não confirmados nesta central.
-- **Próximo passo:** localizar repositório/fonte canônica e inventariar entregas existentes.
+- **Repositório/fonte canônica:** não confirmado no inventário acessível nesta revisão.
+- **Papel:** experiência e tecnologia visual.
+- **Estado no índice:** não verificado.
+- **Pendência:** identificar fonte canônica e inventariar código, conteúdo, versões e testes existentes.
 
-## Regras de status
+## NEXA-FI
+- **Referência:** módulo proposto do NEXA INTERCONECT; não há repositório independente confirmado.
+- **Papel proposto:** conectividade resiliente, economia de dados e comunicação local/offline quando tecnicamente e legalmente suportadas.
+- **Estado no índice:** planejado / não implementado.
+- **Limites:** não promete acesso gratuito a redes privadas, não contorna autenticação de operadoras e depende de hardware, cobertura, licenças e regras aplicáveis.
 
-Use somente estes estados:
-- **Planejado:** ideia ou requisito ainda sem implementação demonstrada.
-- **Em desenvolvimento:** existe trabalho de implementação identificável.
-- **Em teste:** há uma versão identificada sendo validada.
-- **Validado:** critérios e resultados de teste registrados, com ambiente e versão.
-- **Pausado:** sem avanço ativo por decisão explícita.
-- **Não verificado:** informação insuficiente para afirmar outro estado.
+## Universo de mangá e anime
+- **Repositório/fonte canônica:** não confirmado.
+- **Papel:** universo narrativo compartilhado entre mangá, anime e, quando aplicável, jogos.
+- **Estado no índice:** não verificado quanto à implementação técnica.
+- **Pendência:** definir arquivo mestre de continuidade, bíblia narrativa, cronologia, personagens e controle de versões antes de declarar produção integrada.
 
-Nunca inferir que uma aplicação está pronta a partir de documentação, protótipo visual, workflow verde ou APK compilado isoladamente.
+## MEF
+- **Referência:** governança documental nesta central.
+- **Papel:** Centro de gravidade / Medidor Estrutura Familiar; organização, supervisão humana, critérios, decisões e auditoria do conjunto.
+- **Estado no índice:** método organizacional definido; sistema próprio não verificado.
+- **Limite:** MEF não é autoridade técnica irrestrita nem substitui aprovações humanas.
+
+## Repositórios acessíveis observados nesta revisão
+
+A conexão GitHub apresentou estes repositórios do proprietário:
+- `central-nexa-de-reposit-rios-` — público, branch padrão `main`.
+- `nexa-interconect-` — público, branch padrão `main`.
+- `Nextory` — público, branch padrão `main`.
+- `NINJA-SHOBU` — privado, branch padrão `main`.
+- `ChatGPT` — público, branch padrão `v2-dev`; relação com os nove projetos desta central não confirmada.
+
+A lista é o conjunto retornado pela conexão instalada, não uma prova de que sejam os únicos repositórios existentes na conta.
+
+## Vocabulário de estado
+
+- **Planejado:** requisito ou ideia sem implementação demonstrada.
+- **Em desenvolvimento:** há implementação ou protótipo identificável.
+- **Em teste:** versão e ambiente de validação identificados.
+- **Validado:** critérios, versão, ambiente e resultados de teste registrados.
+- **Pausado:** pausa deliberada documentada.
+- **Não verificado:** evidência insuficiente para classificar com segurança.
+
+Um README, protótipo visual, APK compilado ou workflow configurado isoladamente não prova que o produto esteja pronto.
