@@ -7,9 +7,10 @@
 - **Repositório:** https://github.com/josetdossantos/nexa-interconect-
 - **Referência observada:** README da branch `main`.
 - **Conteúdo declarado pelo repositório:** fundação documental; policy engine de referência em `src/policy-engine.mjs`; nove testes automatizados; workflow de CI.
-- **Estado no índice:** em desenvolvimento (escopo de fundação).
+- **Evidência adicional:** branch `feature/nexira-local-sqlite-mvp-0.1` contém implementação local NEXIRA em Python/SQLite, documentação de implementação e PR #1 em draft. Execuções GitHub Actions observadas em 2026-12-20 passaram para NEXA Core CI e NEXIRA local SQLite tests nessa branch.
+- **Estado no índice:** em desenvolvimento (fundação NEXA + MVP local NEXIRA isolado em branch).
 - **Não afirmar:** serviço de produção, identidade/autorização completa ou ecossistema integrado.
-- **Pendências de auditoria:** conferir commit mais recente, workflows atuais, resultado dos nove testes e inventário completo de módulos.
+- **Pendências de auditoria:** revisar segurança da implementação SQLite NEXIRA (banco local sem criptografia em repouso; identidade/ator não autenticado; ciclo de chaves incompleto), reconciliar contagem de testes entre documentação e CI, conferir PR #1 e inventário completo de módulos.
 
 ## NEXORA
 - **Repositório:** https://github.com/josetdossantos/Nextory
@@ -20,16 +21,20 @@
 - **Pendências de auditoria:** verificar branch canônica, commit, testes, workflows e situação de PRs. Não renomear repositório sem decisão explícita.
 
 ## NEXIRA
-- **Referência de associação:** NEXA INTERCONECT; repositório independente não confirmado.
+- **Repositório:** `https://github.com/josetdossantos/nexa-interconect-`; branch `feature/nexira-local-sqlite-mvp-0.1`; PR #1 em draft.
 - **Contexto documental:** identidade persistente, memória episódica/semântica/de preferências, continuidade, proveniência e separação entre fatos, inferências e opiniões.
-- **Estado no índice:** não verificado quanto a repositório e implementação.
-- **Pendência:** identificar a especificação canônica e decidir formalmente sua arquitetura e fronteiras, preservando a definição fornecida.
+- **Implementação identificada:** protótipo local Python/SQLite com espaços, consentimento, hashes/proveniência, status epistemológico, FTS, correções versionadas, revogação, purge, export/import e backup/restauração cifrados.
+- **Validação observada:** workflow NEXIRA local SQLite tests passou; a documentação registra 17/17 em Python 3.10 e 17/17 em Python 3.12. A implementação continua alpha e não é adequada a dados pessoais sensíveis.
+- **Limites:** banco SQLite ativo sem criptografia em repouso; IDs de ator não são autenticação; escopos de consentimento e ciclo de chaves incompletos; sem Android, cloud sync ou conectores.
+- **Estado no índice:** MVP local em desenvolvimento e branch isolada; não é serviço de produção.
+- **Pendência:** revisar PR, reconciliar contagem da suíte (status informa 21 testes, CI relata 17 por versão) e manter bloqueio de dados sensíveis.
 
 ## NINJA-SHOBU
 - **Repositório:** https://github.com/josetdossantos/NINJA-SHOBU (privado; acesso restrito).
 - **Conteúdo declarado no README da branch `main`:** projeto Godot 4.5.1, cena 3D, ciclo de combate, sistemas de RPG, salvamento JSON e cinco testes headless. O README registra que os cinco testes passaram no estado nele documentado.
 - **Estado no índice:** em desenvolvimento.
-- **Limitações declaradas:** personagem visual provisório; APK de depuração não é release; instalação e execução em aparelho real são necessárias para validação Android.
+- **Evidência adicional:** branch `feature/visual-integration-3d-0.1` apresenta README atualizado e CI Godot concluída com sucesso em 2026-12-17 (7 testes headless declarados no README). A cena inclui Vila do Vale e personagem humanoide procedural provisório.
+- **Limitações declaradas:** personagem visual provisório, não arte final; APK de depuração não é release; a CI verde da branch de integração visual não prova APK instalado nem execução em aparelho real. A branch `recovery/enemy-world-integration-0.6` e as PRs de recuperação permanecem separadas.
 - **Pendências de auditoria:** conferir commit e workflow atuais, branch de recuperação ativa, integração do mundo e evidência de execução em dispositivo. Não substituir APK estável por build experimental.
 
 ## PRATIQUE
