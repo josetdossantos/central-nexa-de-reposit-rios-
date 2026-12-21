@@ -33,16 +33,18 @@
 - **Pendências de auditoria:** conferir commit e workflow atuais, branch de recuperação ativa, integração do mundo e evidência de execução em dispositivo. Não substituir APK estável por build experimental.
 
 ## PRATIQUE
-- **Repositório/fonte canônica:** não confirmado no inventário acessível nesta revisão.
+- **Repositório/fonte canônica:** ainda não confirmada. Artefatos de trabalho identificados em `josetdossantos/Nextory`, branch `release/visorum-0.1-independent`, diretório `03-PRATIQUE-VISORUM/`; PR #38 aberta como draft.
 - **Papel:** aprendizagem prática e desenvolvimento de competências, com slogan "Pois a prática leva à perfeição".
-- **Estado no índice:** não verificado.
-- **Pendência:** identificar fonte canônica e inventariar código, conteúdo, versões e testes existentes.
+- **Estado no índice:** base documental e proposta identificadas; conteúdo técnico de trabalho compartilhado com VISORUM, sem produto operacional validado.
+- **Limite:** não representa parceria, aprovação, vínculo ou iniciativa oficial da PRATIKA. Não usar marca, material interno ou dados reais sem autorização.
+- **Pendência:** separar e consolidar fonte canônica do PRATIQUE, confirmar escopo e inventariar conteúdo/versões/testes.
 
 ## VISORUM
-- **Repositório/fonte canônica:** não confirmado no inventário acessível nesta revisão.
+- **Repositório/fonte canônica:** ainda não confirmada. Protótipo de trabalho localizado em `josetdossantos/Nextory`, branch `release/visorum-0.1-independent`, diretório `03-PRATIQUE-VISORUM/prototype/`; PR #38 aberta como draft.
 - **Papel:** organização, visualização e utilização de informações, priorizando funções locais/offline.
-- **Estado no índice:** não verificado.
-- **Pendência:** identificar fonte canônica e inventariar código, conteúdo, versões e testes existentes.
+- **Estado no índice:** protótipo offline identificável (catálogo, três unidades, quiz, progresso de sessão, rascunhos e exportação JSON); quatro testes unitários próprios aprovados na execução observada.
+- **Limites:** sem backend, login, banco, sincronização ou persistência; não é produto implantado. CI global da branch falhou por import ausente no módulo `services/build-orchestrator` (15/16 testes globais passaram); testes manuais e validação móvel/acessibilidade permanecem pendentes.
+- **Pendência:** consolidar fonte canônica, corrigir/segregar o bloqueio preexistente da suíte global e executar validação manual antes de qualquer release.
 
 ## NEXA-FI
 - **Natureza:** projeto independente integrado ao ecossistema NEXA, conforme a especificação atual.
