@@ -1,54 +1,51 @@
-# Central de Projetos — MEF
+# Central de Repositórios — Ecossistema
 
-**Índice público de organização, documentação e acompanhamento do ecossistema de projetos.**
+**Índice documental, catálogo de repositórios e governança de versões dos projetos.**
 
-Esta central funciona como ponto de entrada documental. Ela não reúne nem substitui os códigos dos projetos: cada iniciativa mantém seu próprio repositório, identidade, histórico, permissões e ciclo de entrega.
+Esta central organiza referências e evidências. Ela não agrega nem substitui o código dos projetos: cada iniciativa conserva seu repositório, identidade, permissões, dados e histórico.
 
-> **Estado desta central:** organização documental inicial. Os registros descrevem referências e planejamento; não significam que todos os produtos estejam implementados, integrados ou testados.
+> **Estado:** documentação em evolução. Um registro neste índice não comprova que um produto esteja concluído, integrado ou validado em produção.
 
-## Princípios de organização
+## Projetos acompanhados
 
-1. Preservar os repositórios e históricos existentes.
-2. Manter cada projeto isolado, com identidade, dados e permissões próprios.
-3. Compartilhar conhecimento e componentes somente por interfaces explícitas e autorizadas.
-4. Distinguir claramente implementado, planejado, em teste e não verificado.
-5. Priorizar ferramentas gratuitas, padrões abertos e portabilidade.
-6. Não publicar credenciais, dados pessoais, informações privadas ou segredos operacionais.
-7. Exigir autorização humana para gastos, publicação externa, integrações e mudanças de risco.
-8. Registrar evidências antes de declarar uma entrega concluída.
-
-## Mapa dos projetos
-
-| Projeto | Papel | Referência |
+| Projeto | Referência documental | Situação resumida |
 |---|---|---|
-| MEF | Governança, organização, supervisão e auditoria do conjunto | Este repositório |
-| NEXA INTERCONECT | Ecossistema modular de conexões, serviços e inteligência | [Repositório](https://github.com/josetdossantos/nexa-interconect-) |
-| NEXA-FI | Módulo proposto de conectividade e resiliência digital dentro do NEXA INTERCONECT | A documentar no repositório NEXA |
-| NEXORA | Engenharia de software, diagnóstico, testes e recuperação assistida | [Nextory](https://github.com/josetdossantos/Nextory) |
-| Ninja Shobu | RPG de ação 3D independente | [Repositório](https://github.com/josetdossantos/NINJA-SHOBU) |
-| PRATIQUE | Aprendizagem prática e desenvolvimento de competências | Repositório próprio a confirmar |
-| VISORUM | Projeto de experiência e tecnologia visual | Repositório próprio a confirmar |
+| NEXA INTERCONECT | [Repositório](https://github.com/josetdossantos/nexa-interconect-) | Fundação documental e policy engine de referência descritos no README; produto completo não comprovado |
+| NEXORA | [Nextory — repositório histórico/canônico em revisão](https://github.com/josetdossantos/Nextory) | Protótipo e núcleo de permissões/auditoria descritos; não é produto final |
+| NEXIRA | NEXA INTERCONECT — associação documental a confirmar | Especificação de identidade e memória; repositório independente não confirmado |
+| NINJA-SHOBU | Repositório privado: `josetdossantos/NINJA-SHOBU` | Projeto Godot; consultar repositório e workflows antes de afirmar estado atual |
+| PRATIQUE | Repositório/fonte canônica a confirmar | Projeto conhecido; implementação e localização canônica não verificadas |
+| VISORUM | Repositório/fonte canônica a confirmar | Projeto conhecido; implementação e localização canônica não verificadas |
+| NEXA-FI | Projeto independente integrado ao ecossistema NEXA | Definição original ainda precisa ser recuperada; não atribuir funcionalidades por hipótese |
+| Universo de mangá e anime | Fonte/repositório canônico a confirmar | Universo narrativo em desenvolvimento conceitual; repositório independente não confirmado |
+| MEF | Esta central (governança documental) | Método de organização e supervisão; sistema próprio não verificado |
 
-Os nomes e papéis acima são um índice de planejamento. A existência de uma entrada não comprova implementação ou integração técnica.
+## Documentos oficiais desta central
 
-## Documentos desta central
+- [PROJECT_INDEX](docs/PROJECT_INDEX.md) — projetos, referências e estados.
+- [OPERATING_MODEL](docs/OPERATING_MODEL.md) — fluxo de trabalho, responsabilidades e aprovações.
+- [DECISION_LOG](docs/DECISION_LOG.md) — decisões documentadas e histórico.
+- [RESOURCE_REGISTER](docs/RESOURCE_REGISTER.md) — recursos e limites não sensíveis.
+- [REPOSITORY_CATALOG](docs/REPOSITORY_CATALOG.yml) — catálogo estruturado de projetos e repositórios conhecidos.
+- [TEST_REGISTER](docs/TEST_REGISTER.md) — evidências e lacunas de validação.
+- [VERSIONING_POLICY](docs/VERSIONING_POLICY.md) — proteção de versões estáveis e fluxo experimental.
+- [NEXA-FI_SCOPE_RECOVERY](docs/NEXA_FI_SCOPE_RECOVERY.md) — recuperação da definição original, sem pressupor escopo.
 
-- [Índice e situação dos projetos](docs/PROJECT_INDEX.md)
-- [Modelo de trabalho e governança](docs/OPERATING_MODEL.md)
-- [Registro de decisões e alterações](docs/DECISION_LOG.md)
-- [Inventário de recursos e ambiente](docs/RESOURCE_REGISTER.md)
+## Regras essenciais
 
-## Como atualizar
+1. Preservar repositórios, branches, tags, releases e histórico existentes.
+2. Não inferir repositório, branch, versão, dependência ou funcionalidade.
+3. Separar fato verificado, informação declarada no README, hipótese e pendência.
+4. Nunca substituir a versão estável por uma versão experimental.
+5. Fazer mudanças por branch e revisão; não alterar diretamente a linha estável sem autorização específica.
+6. Não publicar segredos, dados pessoais, inventários privados ou credenciais.
+7. Não contatar terceiros, contratar serviços ou assumir despesas.
+8. Só declarar testes aprovados com execução identificável e evidência consultável.
 
-- Alterações nesta central devem ser documentais e não destrutivas.
-- Mudanças no código devem ocorrer no repositório do projeto correspondente.
-- Antes de integrar projetos, documentar finalidade, dados envolvidos, permissões, riscos, testes e plano de reversão.
-- Não registrar tokens, senhas, chaves, dados de contas, informações pessoais ou detalhes privados neste repositório público.
+## Atualização
 
-## Privacidade e segurança
-
-Este repositório é público. Publique aqui somente documentação apropriada para divulgação pública. Informações operacionais privadas, credenciais, inventários sensíveis e dados pessoais devem permanecer fora dele.
+A central registra metadados e documentação. Mudanças de código permanecem no repositório do projeto correspondente. Antes de uma integração, registrar interfaces, dados envolvidos, permissões, riscos, testes e reversão.
 
 ## Licença
 
-Nenhuma licença foi definida por esta documentação. Não presuma autorização para reutilização, redistribuição ou exploração comercial dos materiais dos projetos vinculados.
+Nenhuma licença comum foi definida por esta documentação. Respeite as licenças e avisos de cada repositório; não presuma autorização de reutilização ou redistribuição.
