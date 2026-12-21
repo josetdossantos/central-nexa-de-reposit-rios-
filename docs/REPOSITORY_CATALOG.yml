@@ -35,13 +35,21 @@ projects:
   - id: pratique
     name: "PRATIQUE"
     repository: null
-    status: "não verificado"
-    evidence: "Projeto conhecido; repositório/fonte canônica não identificado na conexão consultada."
+    working_repository: "https://github.com/josetdossantos/Nextory"
+    working_branch: "release/visorum-0.1-independent"
+    working_path: "03-PRATIQUE-VISORUM/"
+    pull_request: "https://github.com/josetdossantos/Nextory/pull/38"
+    status: "base documental em revisão; fonte canônica não confirmada"
+    evidence: "README da frente de trabalho distingue PRATIQUE de VISORUM e declara ausência de vínculo/parceria oficial com PRATIKA; PRATIQUE ainda precisa de consolidação de escopo e fonte canônica."
   - id: visorum
     name: "VISORUM"
     repository: null
-    status: "não verificado"
-    evidence: "Projeto conhecido; repositório/fonte canônica não identificado na conexão consultada."
+    working_repository: "https://github.com/josetdossantos/Nextory"
+    working_branch: "release/visorum-0.1-independent"
+    working_path: "03-PRATIQUE-VISORUM/"
+    pull_request: "https://github.com/josetdossantos/Nextory/pull/38"
+    status: "protótipo offline em revisão; não é release"
+    evidence: "Protótipo com catálogo, três unidades, quiz, progresso de sessão, rascunhos e exportação JSON. Quatro testes próprios passaram; CI global falhou por import ausente no Build Orchestrator (15/16 testes globais passaram). Testes manuais e validação Android pendentes."
   - id: nexa-fi
     name: "NEXA-FI"
     repository: null
