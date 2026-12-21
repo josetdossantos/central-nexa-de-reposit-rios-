@@ -10,14 +10,14 @@ Esta central organiza referências e evidências. Ela não agrega nem substitui 
 
 | Projeto | Referência documental | Situação resumida |
 |---|---|---|
-| NEXA INTERCONECT | [Repositório](https://github.com/josetdossantos/nexa-interconect-) | Fundação documental e policy engine de referência descritos no README do projeto; produto completo não comprovado |
+| NEXA INTERCONECT | [Repositório](https://github.com/josetdossantos/nexa-interconect-) | Fundação documental e policy engine de referência descritos no README; produto completo não comprovado |
 | NEXORA | [Nextory — repositório histórico/canônico em revisão](https://github.com/josetdossantos/Nextory) | Protótipo e núcleo de permissões/auditoria descritos; não é produto final |
-| NEXIRA | NEXA INTERCONECT — associação documental a confirmar | Especificação/memória-first; repositório independente não confirmado |
-| NINJA-SHOBU | Repositório privado: `josetdossantos/NINJA-SHOBU` | Projeto Godot; consultar o repositório e os workflows antes de afirmar estado atual |
+| NEXIRA | NEXA INTERCONECT — associação documental a confirmar | Especificação de identidade e memória; repositório independente não confirmado |
+| NINJA-SHOBU | Repositório privado: `josetdossantos/NINJA-SHOBU` | Projeto Godot; consultar repositório e workflows antes de afirmar estado atual |
 | PRATIQUE | Repositório/fonte canônica a confirmar | Projeto conhecido; implementação e localização canônica não verificadas |
 | VISORUM | Repositório/fonte canônica a confirmar | Projeto conhecido; implementação e localização canônica não verificadas |
-| NEXA-FI | Módulo proposto do NEXA INTERCONECT | Conceito; não registrar como produto implementado |
-| Universo de mangá e anime | Fonte/repositório canônico a confirmar | Universo narrativo em desenvolvimento conceitual; não há repositório independente confirmado |
+| NEXA-FI | Projeto independente integrado ao ecossistema NEXA | Definição original ainda precisa ser recuperada; não atribuir funcionalidades por hipótese |
+| Universo de mangá e anime | Fonte/repositório canônico a confirmar | Universo narrativo em desenvolvimento conceitual; repositório independente não confirmado |
 | MEF | Esta central (governança documental) | Método de organização e supervisão; sistema próprio não verificado |
 
 ## Documentos oficiais desta central
@@ -29,6 +29,7 @@ Esta central organiza referências e evidências. Ela não agrega nem substitui 
 - [REPOSITORY_CATALOG](docs/REPOSITORY_CATALOG.yml) — catálogo estruturado de projetos e repositórios conhecidos.
 - [TEST_REGISTER](docs/TEST_REGISTER.md) — evidências e lacunas de validação.
 - [VERSIONING_POLICY](docs/VERSIONING_POLICY.md) — proteção de versões estáveis e fluxo experimental.
+- [NEXA-FI_SCOPE_RECOVERY](docs/NEXA_FI_SCOPE_RECOVERY.md) — recuperação da definição original, sem pressupor escopo.
 
 ## Regras essenciais
 
