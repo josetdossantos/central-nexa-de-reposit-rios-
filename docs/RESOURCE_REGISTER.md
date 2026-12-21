@@ -1,42 +1,35 @@
 # Inventário de recursos e ambiente
 
-Este inventário registra somente recursos gerais e não sensíveis. Não inserir identificadores de conta, endereços pessoais, tokens, senhas, chaves ou dados privados.
+Este inventário registra somente recursos gerais e não sensíveis. Não inserir identificadores de conta, endereços pessoais, tokens, senhas, chaves, dados pessoais ou estados privados de dispositivos.
 
-## Condições de trabalho confirmadas
-- Dispositivo principal: Motorola Moto G04s, Android 14.
-- Acesso a computador: não disponível no momento.
-- Armazenamento desejado: GitHub e nuvem.
-- Orçamento: priorizar alternativas gratuitas; qualquer despesa requer autorização.
-- Estado informado em 2026-12-17: celular funcionando normalmente.
+## Condições de trabalho
+- Preferência por ferramentas gratuitas e tecnologias abertas.
+- Acesso móvel como contexto de uso; evitar depender de computador local.
+- GitHub como referência de código, histórico e revisão.
+- Qualquer despesa, contratação ou contato externo exige autorização específica; não faz parte desta central.
 
 ## Papéis dos recursos
 
 | Recurso | Uso principal | Regra |
 |---|---|---|
-| GitHub | Código-fonte, histórico, revisão e releases | Fonte oficial do código |
-| Armazenamento em nuvem | Backups e arquivos grandes | Não substituir Git nem manter segredos em pastas públicas |
-| Android | Administração e testes em aparelho real | Preservar estabilidade; sem root ou mudanças arriscadas |
-| CI em nuvem | Testes automatizados e builds compatíveis | Conferir logs, artefatos, versão e hashes |
-| ChatGPT | Pesquisa, planejamento, análise e apoio à produção | Não presumir execução autônoma contínua |
+| GitHub | Código-fonte, histórico, revisão, branches e releases | Fonte oficial do código |
+| CI em nuvem | Testes e builds reproduzíveis | Conferir logs, commit, artefatos e hashes |
+| Armazenamento em nuvem | Backups e arquivos grandes | Não substituir Git nem armazenar segredos em locais públicos |
+| Dispositivo Android | Administração e testes reais | Preservar estabilidade; sem root ou mudanças arriscadas |
+| ChatGPT | Pesquisa, planejamento, análise e apoio à documentação | Não presumir execução autônoma contínua |
 
-## Organização sugerida de arquivos na nuvem
-
-- MEF/ — documentos públicos e privados separados.
-- NEXA-INTERCONECT/ — documentação, exportações e backups.
-- NEXA-FI/ — pesquisas, requisitos e testes.
-- NEXORA/ — documentação e artefatos.
-- PRATIQUE/ — conteúdos e materiais de aprendizagem.
-- VISORUM/ — referências visuais e protótipos.
-- NINJA-SHOBU/ — builds, assets e backups.
+## Organização documental
+- A central contém índices, políticas, catálogo e evidências não sensíveis.
+- Cada projeto mantém documentação técnica detalhada no próprio repositório.
+- Arquivos privados, dados pessoais e credenciais ficam fora da central pública.
+- Artefatos binários devem apontar para releases/artefatos identificados, sem cópias não rastreáveis.
 
 ## Política de backup
-
-- Manter o código no GitHub e cópia periódica dos repositórios importantes.
-- Manter arquivos grandes e artefatos de teste na nuvem, com versão e data.
+- Manter código no GitHub e cópia periódica dos repositórios importantes.
+- Manter arquivos grandes e artefatos de teste em armazenamento apropriado, com versão e data.
 - Verificar se a cópia pode ser aberta/restaurada; upload concluído não prova backup válido.
 - Nunca armazenar segredos em repositórios públicos.
 - Antes de substituir qualquer arquivo estável, preservar a versão anterior e obter aprovação.
 
-## Próxima verificação
-
-Identificar o serviço de nuvem já disponível e seus limites gratuitos antes de recomendar migração ou novas instalações. Não é necessário instalar aplicativo adicional para esta etapa.
+## Limitações do inventário
+A conexão GitHub consultada retorna apenas repositórios dentro do escopo de instalação e permissões disponíveis. Ausência de um projeto nessa lista não prova inexistência de repositório em outro espaço, conta ou serviço.
