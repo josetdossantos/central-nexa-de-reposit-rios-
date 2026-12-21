@@ -21,9 +21,9 @@
 
 ## NEXIRA
 - **Referência de associação:** NEXA INTERCONECT; repositório independente não confirmado.
-- **Contexto documental:** iniciativa de memória/continuidade com proveniência e separação entre fatos, inferências e opiniões.
+- **Contexto documental:** identidade persistente, memória episódica/semântica/de preferências, continuidade, proveniência e separação entre fatos, inferências e opiniões.
 - **Estado no índice:** não verificado quanto a repositório e implementação.
-- **Pendência:** identificar a especificação canônica e decidir formalmente se é módulo, serviço ou projeto independente.
+- **Pendência:** identificar a especificação canônica e decidir formalmente sua arquitetura e fronteiras, preservando a definição fornecida.
 
 ## NINJA-SHOBU
 - **Repositório:** https://github.com/josetdossantos/NINJA-SHOBU (privado; acesso restrito).
@@ -34,25 +34,28 @@
 
 ## PRATIQUE
 - **Repositório/fonte canônica:** não confirmado no inventário acessível nesta revisão.
-- **Papel:** aprendizagem prática e desenvolvimento de competências.
+- **Papel:** aprendizagem prática e desenvolvimento de competências, com slogan "Pois a prática leva à perfeição".
 - **Estado no índice:** não verificado.
 - **Pendência:** identificar fonte canônica e inventariar código, conteúdo, versões e testes existentes.
 
 ## VISORUM
 - **Repositório/fonte canônica:** não confirmado no inventário acessível nesta revisão.
-- **Papel:** experiência e tecnologia visual.
+- **Papel:** organização, visualização e utilização de informações, priorizando funções locais/offline.
 - **Estado no índice:** não verificado.
 - **Pendência:** identificar fonte canônica e inventariar código, conteúdo, versões e testes existentes.
 
 ## NEXA-FI
-- **Referência:** módulo proposto do NEXA INTERCONECT; não há repositório independente confirmado.
-- **Papel proposto:** conectividade resiliente, economia de dados e comunicação local/offline quando tecnicamente e legalmente suportadas.
-- **Estado no índice:** planejado / não implementado.
-- **Limites:** não promete acesso gratuito a redes privadas, não contorna autenticação de operadoras e depende de hardware, cobertura, licenças e regras aplicáveis.
+- **Natureza:** projeto independente integrado ao ecossistema NEXA, conforme a especificação atual.
+- **Repositório/fonte canônica:** não confirmado.
+- **Primeira etapa obrigatória:** recuperar e documentar a definição original do projeto.
+- **Estado no índice:** planejado; escopo funcional ainda não validado.
+- **Regra:** não presumir que seja projeto de conectividade, carteira, banco, pagamentos ou qualquer outro produto financeiro/tecnológico sem evidência da definição original.
+- **Próximo passo:** consultar documentos e conversas de origem disponíveis; registrar a definição literal, proveniência e lacunas antes de propor arquitetura.
 
 ## Universo de mangá e anime
 - **Repositório/fonte canônica:** não confirmado.
-- **Papel:** universo narrativo compartilhado entre mangá, anime e, quando aplicável, jogos.
+- **Papel:** universo narrativo original compartilhado entre mangá, anime e, quando aplicável, jogos.
+- **Princípio:** mangá como fonte narrativa inicial; adaptações devem preservar cronologia, personagens, regras do mundo e continuidade.
 - **Estado no índice:** não verificado quanto à implementação técnica.
 - **Pendência:** definir arquivo mestre de continuidade, bíblia narrativa, cronologia, personagens e controle de versões antes de declarar produção integrada.
 
