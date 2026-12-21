@@ -1,0 +1,81 @@
+schema_version: 1
+updated_at: "2026-12-20"
+central_repository: "https://github.com/josetdossantos/central-nexa-de-reposit-rios-"
+projects:
+  - id: nexa-interconect
+    name: "NEXA INTERCONECT"
+    repository: "https://github.com/josetdossantos/nexa-interconect-"
+    visibility: public
+    default_branch: main
+    relation: independent_ecosystem
+    status: "em desenvolvimento"
+    evidence: "README da main declara policy engine de referência e nove testes; execução atual não revalidada nesta revisão."
+  - id: nexora
+    name: "NEXORA"
+    repository: "https://github.com/josetdossantos/Nextory"
+    visibility: public
+    default_branch: main
+    historical_repository_name: "Nextory"
+    status: "em desenvolvimento"
+    evidence: "README da main descreve núcleo de permissões/auditoria e protótipo Android; não é produto final."
+  - id: nexira
+    name: "NEXIRA"
+    repository: null
+    repository_reference: "https://github.com/josetdossantos/nexa-interconect-"
+    relation: "associação documental pendente de confirmação"
+    status: "não verificado"
+  - id: ninja-shobu
+    name: "NINJA-SHOBU"
+    repository: "https://github.com/josetdossantos/NINJA-SHOBU"
+    visibility: private
+    default_branch: main
+    status: "em desenvolvimento"
+    evidence: "README da main descreve projeto Godot e cinco testes; resultado atual de CI e validação física precisam de consulta."
+  - id: pratique
+    name: "PRATIQUE"
+    repository: null
+    status: "não verificado"
+    evidence: "Projeto conhecido; repositório/fonte canônica não identificado na conexão consultada."
+  - id: visorum
+    name: "VISORUM"
+    repository: null
+    status: "não verificado"
+    evidence: "Projeto conhecido; repositório/fonte canônica não identificado na conexão consultada."
+  - id: nexa-fi
+    name: "NEXA-FI"
+    repository: null
+    repository_reference: "https://github.com/josetdossantos/nexa-interconect-"
+    relation: "módulo proposto"
+    status: "planejado"
+    evidence: "Conceito documental; não há aplicação independente confirmada."
+  - id: manga-anime-universe
+    name: "Universo de mangá e anime"
+    repository: null
+    status: "não verificado"
+    evidence: "Universo narrativo conhecido; fonte técnica canônica não confirmada."
+  - id: mef
+    name: "MEF"
+    repository: "https://github.com/josetdossantos/central-nexa-de-reposit-rios-"
+    relation: "governança documental"
+    status: "em organização documental"
+    evidence: "Método organizacional descrito nesta central; sistema próprio não verificado."
+repository_inventory_observed:
+  connection_scope: "repositórios retornados pela instalação GitHub consultada"
+  repositories:
+    - full_name: "josetdossantos/central-nexa-de-reposit-rios-"
+      visibility: public
+      default_branch: main
+    - full_name: "josetdossantos/nexa-interconect-"
+      visibility: public
+      default_branch: main
+    - full_name: "josetdossantos/Nextory"
+      visibility: public
+      default_branch: main
+    - full_name: "josetdossantos/NINJA-SHOBU"
+      visibility: private
+      default_branch: main
+    - full_name: "josetdossantos/ChatGPT"
+      visibility: public
+      default_branch: v2-dev
+      project_mapping: unconfirmed
+  note: "Inventário limitado ao escopo retornado pela conexão; não prova inexistência de outros repositórios."
