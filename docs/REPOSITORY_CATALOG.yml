@@ -9,7 +9,7 @@ projects:
     default_branch: main
     relation: independent_ecosystem
     status: "em desenvolvimento"
-    evidence: "README da main declara policy engine de referência e nove testes; execução atual não revalidada nesta revisão."
+    evidence: "README declara policy engine de referência e nove testes. Branch feature/nexira-local-sqlite-mvp-0.1 contém MVP NEXIRA Python/SQLite; PR #1 draft; NEXA Core CI e NEXIRA local SQLite tests passaram em 2026-12-20. SQLite ativo sem criptografia em repouso; não é produção."
   - id: nexora
     name: "NEXORA"
     repository: "https://github.com/josetdossantos/Nextory"
@@ -20,18 +20,19 @@ projects:
     evidence: "README da main descreve núcleo de permissões/auditoria e protótipo Android; não é produto final."
   - id: nexira
     name: "NEXIRA"
-    repository: null
-    repository_reference: "https://github.com/josetdossantos/nexa-interconect-"
-    relation: "associação documental pendente de confirmação"
-    status: "não verificado"
-    evidence: "Especificação de identidade e memória conhecida; repositório independente e implementação não confirmados."
+    repository: "https://github.com/josetdossantos/nexa-interconect-"
+    working_branch: "feature/nexira-local-sqlite-mvp-0.1"
+    pull_request: "https://github.com/josetdossantos/nexa-interconect-/pull/1"
+    relation: "MVP de memória local dentro do ecossistema NEXA; branch isolada"
+    status: "alpha local em revisão"
+    evidence: "Python/SQLite, consentimento, proveniência, separação epistemológica, revogação, export/import e backup cifrado; CI passou. Não armazenar dados sensíveis: banco ativo sem criptografia em repouso e autenticação/ciclo de chaves incompletos."
   - id: ninja-shobu
     name: "NINJA-SHOBU"
     repository: "https://github.com/josetdossantos/NINJA-SHOBU"
     visibility: private
     default_branch: main
     status: "em desenvolvimento"
-    evidence: "README da main descreve projeto Godot e cinco testes; resultado atual de CI e validação física precisam de consulta."
+    evidence: "README main descreve Godot e cinco testes. Branch feature/visual-integration-3d-0.1 teve CI Godot verde em 2026-12-17; personagem procedural provisório. Nenhuma validação Android em aparelho real confirmada."
   - id: pratique
     name: "PRATIQUE"
     repository: null
